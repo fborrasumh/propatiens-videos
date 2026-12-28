@@ -1,0 +1,110 @@
+WEBVTT
+
+1
+00:00:03.308 --> 00:00:07.804
+Un acta no es un papel que se hace si hay tiempo. La ley orgánica del derecho de
+
+2
+00:00:07.834 --> 00:00:12.499
+asociación, de 2002, pide que las asociaciones recojan en un libro las actas de las
+
+3
+00:00:12.529 --> 00:00:15.554
+reuniones de sus órganos de gobierno y representación.
+
+4
+00:00:15.965 --> 00:00:20.811
+Y también habla de las convocatorias. Si vuestros estatutos no dicen otra cosa, la
+
+5
+00:00:20.841 --> 00:00:23.546
+asamblea general se convoca quince días antes.
+
+6
+00:00:23.957 --> 00:00:28.899
+Ese «si los estatutos no dicen otra cosa» es importante. Vuestros estatutos pueden
+
+7
+00:00:28.929 --> 00:00:31.688
+fijar otros plazos y otras mayorías. Miradlos.
+
+8
+00:00:32.098 --> 00:00:37.032
+La aplicación no conoce vuestros estatutos, salvo que se los subáis. Y aunque se los
+
+9
+00:00:37.062 --> 00:00:40.815
+subáis, la validez de una convocatoria la comprueba una persona.
+
+10
+00:00:41.226 --> 00:00:46.081
+¿Para qué sirve un acta, además de para cumplir? Para tres cosas muy prácticas. Para
+
+11
+00:00:46.111 --> 00:00:50.733
+justificar una decisión ante una entidad que os financia. Para que quien no pudo
+
+12
+00:00:50.763 --> 00:00:55.443
+venir se entere. Y para que, cuando cambie la junta, la nueva sepa de dónde viene
+
+13
+00:00:55.473 --> 00:00:56.024
+cada cosa.
+
+14
+00:00:56.435 --> 00:01:01.134
+Vamos a lo que podemos esperar de la IA. A la izquierda, lo que hace bien. A la
+
+15
+00:01:01.164 --> 00:01:03.528
+derecha, lo que se inventa si la dejáis.
+
+16
+00:01:03.939 --> 00:01:08.546
+Ordena muy bien unas notas sueltas. Pero puede convertir en acuerdo algo que solo se
+
+17
+00:01:08.576 --> 00:01:08.988
+comentó.
+
+18
+00:01:09.399 --> 00:01:14.660
+Separa acuerdos, tareas y plazos. Pero si falta el responsable, puede poner uno que
+
+19
+00:01:14.690 --> 00:01:15.998
+le parezca razonable.
+
+20
+00:01:16.409 --> 00:01:20.827
+Pasa de telegrama a frases claras. Y si faltaba la hora, quizá la rellene.
+
+21
+00:01:21.238 --> 00:01:25.601
+Y adapta el tono a quien va a leer. Pero cuidado con las cifras redondas, que suenan
+
+22
+00:01:25.631 --> 00:01:27.902
+muy bien y a veces no salen de ningún sitio.
+
+23
+00:01:28.313 --> 00:01:32.546
+Un dato inventado en una publicación de redes es un error. Un acuerdo inventado en
+
+24
+00:01:32.576 --> 00:01:36.809
+un acta es un problema serio, porque alguien puede actuar creyendo que se decidió.
+
+25
+00:01:37.220 --> 00:01:41.944
+Por eso JuntIA obliga a la IA a acompañar cada dato con una cita literal de vuestras
+
+26
+00:01:41.974 --> 00:01:45.736
+notas. Y después el código comprueba que esa cita existe de verdad.
+
+27
+00:01:46.148 --> 00:01:47.668
+Vamos a verlo funcionando.
+
