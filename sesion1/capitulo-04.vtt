@@ -1,0 +1,134 @@
+WEBVTT
+
+1
+00:00:03.304 --> 00:00:07.748
+Vamos con el dinero. Para entender lo que cuesta hay que saber cómo se mide el
+
+2
+00:00:07.778 --> 00:00:10.444
+texto. Y el modelo no lee palabras: lee tokens.
+
+3
+00:00:10.855 --> 00:00:16.304
+Un token es un trozo de texto. Las palabras cortas suelen ser un token. Las largas
+
+4
+00:00:16.334 --> 00:00:21.383
+se parten en varios. Aquí, asociación son dos trozos, y organiza, otros dos.
+
+5
+00:00:21.793 --> 00:00:27.327
+No tenéis que contarlos. Basta una regla: en castellano, una palabra son más o menos
+
+6
+00:00:27.357 --> 00:00:31.103
+uno coma tres tokens. Una página entera, unos quinientos.
+
+7
+00:00:31.514 --> 00:00:36.716
+Las otras lenguas no se trocean igual. En euskera, por ejemplo, las palabras son
+
+8
+00:00:36.746 --> 00:00:41.948
+largas y suelen salir más tokens. La diferencia de precio, en cualquier caso, es
+
+9
+00:00:41.978 --> 00:00:42.472
+pequeña.
+
+10
+00:00:42.883 --> 00:00:45.949
+Todo se cobra en tokens: lo que enviáis y lo que recibís.
+
+11
+00:00:46.360 --> 00:00:51.060
+La entrada son las instrucciones y vuestros documentos. El modelo la procesa de
+
+12
+00:00:51.090 --> 00:00:52.198
+golpe, y es barata.
+
+13
+00:00:52.609 --> 00:00:57.396
+La salida es la respuesta. Se genera trozo a trozo, y por eso cuesta unas cinco
+
+14
+00:00:57.426 --> 00:00:58.005
+veces más.
+
+15
+00:00:58.416 --> 00:01:03.266
+Consecuencia práctica: enviad solo el material que hace falta. No subáis la memoria
+
+16
+00:01:03.296 --> 00:01:05.853
+de diez años para redactar una convocatoria.
+
+17
+00:01:06.264 --> 00:01:10.841
+Y pedid respuestas concretas. «En menos de cien palabras» no solo ahorra dinero:
+
+18
+00:01:10.871 --> 00:01:12.626
+casi siempre da un texto mejor.
+
+19
+00:01:13.037 --> 00:01:18.584
+Y ahora, los precios. Son los de OpenAI en noviembre de 2026, en dólares por millón
+
+20
+00:01:18.614 --> 00:01:22.348
+de tokens. Un millón de tokens son unas dos mil páginas.
+
+21
+00:01:22.759 --> 00:01:28.067
+El pequeño, GPT-6 Luna, cuesta diez céntimos de dólar por ese millón de entrada.
+
+22
+00:01:28.097 --> 00:01:31.338
+Sirve para resumir, clasificar y redactar avisos.
+
+23
+00:01:31.749 --> 00:01:37.241
+El siguiente, Terra, cuesta diez veces más. Va bien para actas largas, campañas e
+
+24
+00:01:37.271 --> 00:01:37.855
+informes.
+
+25
+00:01:38.265 --> 00:01:42.484
+Sol es para trabajo exigente, como mejorar un proyecto de subvención.
+
+26
+00:01:42.895 --> 00:01:47.821
+Y Astra, el más caro, cuesta cien veces más que Luna. En una asociación rara vez
+
+27
+00:01:47.851 --> 00:01:48.502
+hace falta.
+
+28
+00:01:48.913 --> 00:01:53.524
+Los precios cambian a menudo, y casi siempre a la baja. Cuando veáis este vídeo
+
+29
+00:01:53.554 --> 00:01:57.050
+pueden ser otros, así que consultad la página del proveedor.
+
+30
+00:01:57.461 --> 00:02:02.009
+Lo que no cambia es la recomendación: empezad por el modelo económico y subid solo
+
+31
+00:02:02.039 --> 00:02:03.740
+si el resultado no os convence.
+
+32
+00:02:04.152 --> 00:02:08.911
+¿Y cómo se sabe si hace falta subir? Haced la misma tarea con los dos y comparad los
+
+33
+00:02:08.941 --> 00:02:13.415
+resultados sin mirar cuál es cuál. Si no los distinguís, quedaos con el barato.
+

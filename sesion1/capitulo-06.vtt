@@ -1,0 +1,122 @@
+WEBVTT
+
+1
+00:00:03.309 --> 00:00:08.227
+¿Cómo de buenos son estos modelos? Un ejemplo que os toca de cerca: el examen MIR,
+
+2
+00:00:08.257 --> 00:00:10.943
+el que hacen los médicos para especializarse.
+
+3
+00:00:11.353 --> 00:00:15.857
+En 2023, ChatGPT acertó algo más de la mitad de las preguntas.
+
+4
+00:00:16.266 --> 00:00:20.608
+En 2025, el mejor modelo evaluado pasó del noventa por ciento.
+
+5
+00:00:21.019 --> 00:00:26.346
+Y en 2026, el noventa y siete, incluyendo las preguntas con imágenes. Son exámenes
+
+6
+00:00:26.376 --> 00:00:31.572
+distintos y no se pueden comparar punto por punto, pero la tendencia está clara.
+
+7
+00:00:31.983 --> 00:00:37.151
+Ahora bien, noventa y siete no es cien. Y aprobar un examen no es atender a una
+
+8
+00:00:37.181 --> 00:00:42.284
+persona. En una asociación de pacientes, la IA no da consejo clínico. Redacta,
+
+9
+00:00:42.314 --> 00:00:44.916
+resume y organiza, y una persona revisa.
+
+10
+00:00:45.327 --> 00:00:49.965
+Pensad en lo que preguntan los socios por teléfono: «¿puedo tomar esto con lo mío?».
+
+11
+00:00:49.995 --> 00:00:54.134
+Esa pregunta no se la pasamos a la IA. Se la pasamos a su equipo sanitario.
+
+12
+00:00:54.545 --> 00:00:59.962
+En este gráfico, cada punto es un modelo. Cuanto más arriba, más capaz. Cuanto más a
+
+13
+00:00:59.992 --> 00:01:01.324
+la derecha, más caro.
+
+14
+00:01:01.735 --> 00:01:06.571
+La zona sombreada es la interesante: modelos casi tan buenos como los mejores, por
+
+15
+00:01:06.601 --> 00:01:08.292
+una pequeña parte del precio.
+
+16
+00:01:08.702 --> 00:01:13.723
+Así que la regla del curso es sencilla. Modelo económico por defecto. Uno más
+
+17
+00:01:13.753 --> 00:01:15.691
+potente, solo para lo difícil.
+
+18
+00:01:16.113 --> 00:01:21.322
+¿Qué es difícil? Lo que exige relacionar muchas partes: leer unas bases, un proyecto
+
+19
+00:01:21.352 --> 00:01:25.999
+y un presupuesto, y ver que no cuadran. Pasar unas notas a limpio no lo es.
+
+20
+00:01:26.410 --> 00:01:31.235
+Otra cosa que conviene saber es cuánto texto cabe en una petición. Se llama ventana
+
+21
+00:01:31.265 --> 00:01:31.937
+de contexto.
+
+22
+00:01:32.348 --> 00:01:37.629
+Mil tokens son dos o tres páginas. Ciento veintiocho mil, unas doscientas cincuenta:
+
+23
+00:01:37.659 --> 00:01:39.336
+una memoria anual completa.
+
+24
+00:01:39.746 --> 00:01:43.635
+Y los modelos actuales pasan del millón. Más de dos mil páginas.
+
+25
+00:01:44.046 --> 00:01:47.517
+Es decir, cabe casi cualquier documento de una asociación.
+
+26
+00:01:47.927 --> 00:01:52.841
+Pero que quepa no significa que convenga. Cada página se paga y, con mucho texto que
+
+27
+00:01:52.871 --> 00:01:57.256
+no viene a cuento, el modelo se despista. Mejor poco y pertinente que todo.
+
+28
+00:01:57.667 --> 00:02:02.458
+Un ejemplo. Para la convocatoria de la próxima junta basta el acta anterior. Si
+
+29
+00:02:02.488 --> 00:02:07.463
+subís las de cinco años, puede aparecer en el orden del día un asunto que se cerró
+
+30
+00:02:07.493 --> 00:02:07.951
+en 2023.
+

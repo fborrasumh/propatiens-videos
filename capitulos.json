@@ -1,0 +1,369 @@
+{
+ "sesiones": [
+  {
+   "t": "Fundamentos y vuestra clave",
+   "c": [
+    {
+     "t": "El curso y lo que os vais a llevar",
+     "d": 141
+    },
+    {
+     "t": "Qué hay detrás de un chat de IA",
+     "d": 163
+    },
+    {
+     "t": "Suscripción, clave de API y dónde van los datos",
+     "d": 147
+    },
+    {
+     "t": "Tokens y precios",
+     "d": 135
+    },
+    {
+     "t": "Cuánto cuesta una tarea de la asociación",
+     "d": 119
+    },
+    {
+     "t": "Elegir un modelo para cada tarea",
+     "d": 129
+    },
+    {
+     "t": "Datos de salud: qué puede salir y qué no",
+     "d": 159
+    },
+    {
+     "t": "Las cuatro apps y su ejemplo sin clave",
+     "d": 124
+    },
+    {
+     "t": "Pedir bien: material, tarea y destinatario",
+     "d": 94
+    },
+    {
+     "t": "El perfil de la asociación",
+     "d": 137
+    },
+    {
+     "t": "Crear vuestra clave, paso a paso",
+     "d": 181
+    },
+    {
+     "t": "Las preguntas que os hará la junta",
+     "d": 149
+    },
+    {
+     "t": "Qué traer a las próximas sesiones",
+     "d": 93
+    }
+   ]
+  },
+  {
+   "t": "Comunicación interna con JuntIA",
+   "c": [
+    {
+     "t": "Lo que se acuerda y no se escribe, se pierde",
+     "d": 107
+    },
+    {
+     "t": "Qué exige la ley y qué hace bien la IA",
+     "d": 109
+    },
+    {
+     "t": "JuntIA: tres pasos y cuatro documentos",
+     "d": 128
+    },
+    {
+     "t": "Del apunte rápido al acta",
+     "d": 112
+    },
+    {
+     "t": "Revisar el acta: lo que sobra y lo que falta",
+     "d": 135
+    },
+    {
+     "t": "Con el formato de siempre",
+     "d": 105
+    },
+    {
+     "t": "La convocatoria de la próxima reunión",
+     "d": 117
+    },
+    {
+     "t": "Un comunicado para buscar voluntariado",
+     "d": 97
+    },
+    {
+     "t": "Un mensaje delicado a los socios",
+     "d": 113
+    },
+    {
+     "t": "El boletín interno",
+     "d": 82
+    },
+    {
+     "t": "Del navegador al Word y al correo",
+     "d": 78
+    },
+    {
+     "t": "El resumen para quien no vino",
+     "d": 97
+    },
+    {
+     "t": "Grabaciones y fotos: cuándo sí y cuándo no",
+     "d": 90
+    },
+    {
+     "t": "Quién hace qué",
+     "d": 111
+    },
+    {
+     "t": "Seis tropiezos habituales",
+     "d": 146
+    },
+    {
+     "t": "Una cadena, y vuestra práctica",
+     "d": 120
+    }
+   ]
+  },
+  {
+   "t": "Comunicación externa con DifundIA",
+   "c": [
+    {
+     "t": "Un mensaje, muchos lectores",
+     "d": 89
+    },
+    {
+     "t": "Palabras que respetan",
+     "d": 81
+    },
+    {
+     "t": "Ninguna afirmación de salud sin respaldo",
+     "d": 90
+    },
+    {
+     "t": "Una idea, una fecha y una campaña",
+     "d": 92
+    },
+    {
+     "t": "Leer los textos con lupa",
+     "d": 107
+    },
+    {
+     "t": "Un ejemplo lleno de trampas",
+     "d": 99
+    },
+    {
+     "t": "Afirmaciones, calendario y fechas clave",
+     "d": 90
+    },
+    {
+     "t": "¿Se entiende? Legibilidad y lectura fácil",
+     "d": 100
+    },
+    {
+     "t": "Las imágenes, con vuestra marca",
+     "d": 106
+    },
+    {
+     "t": "Fotos: reales, prestadas o inventadas",
+     "d": 87
+    },
+    {
+     "t": "Inscripción en línea y código QR",
+     "d": 90
+    },
+    {
+     "t": "Pedir cambios con vuestras palabras",
+     "d": 102
+    },
+    {
+     "t": "Sacar la campaña de la aplicación",
+     "d": 66
+    },
+    {
+     "t": "Tratar con los medios",
+     "d": 80
+    },
+    {
+     "t": "Después de publicar",
+     "d": 119
+    },
+    {
+     "t": "Contar lo que ya ha pasado",
+     "d": 120
+    },
+    {
+     "t": "De una campaña a un trimestre",
+     "d": 116
+    },
+    {
+     "t": "Lista de comprobación y vuestra práctica",
+     "d": 94
+    }
+   ]
+  },
+  {
+   "t": "Proyectos con SubvencIA",
+   "c": [
+    {
+     "t": "Quien evalúa lee con una tabla al lado",
+     "d": 80
+    },
+    {
+     "t": "¿Nos presentamos? Decidirlo en diez minutos",
+     "d": 83
+    },
+    {
+     "t": "Una convocatoria y un borrador normales",
+     "d": 77
+    },
+    {
+     "t": "SubvencIA: qué escribe la IA y qué no",
+     "d": 83
+    },
+    {
+     "t": "La rúbrica, sacada de las bases",
+     "d": 75
+    },
+    {
+     "t": "Revisar la rúbrica y los requisitos",
+     "d": 99
+    },
+    {
+     "t": "La primera nota y la estructura",
+     "d": 98
+    },
+    {
+     "t": "Setenta y cinco puntos: qué hay detrás",
+     "d": 97
+    },
+    {
+     "t": "La necesidad: de la frase hecha al dato",
+     "d": 86
+    },
+    {
+     "t": "Los ciclos: un cambio, una prueba",
+     "d": 107
+    },
+    {
+     "t": "El pulido final",
+     "d": 105
+    },
+    {
+     "t": "Lo que se arregla a mano",
+     "d": 100
+    },
+    {
+     "t": "De la necesidad al indicador: que todo encaje",
+     "d": 84
+    },
+    {
+     "t": "Un presupuesto que se puede defender",
+     "d": 83
+    },
+    {
+     "t": "Los dos documentos en Word",
+     "d": 74
+    },
+    {
+     "t": "Lo que la nota no dice",
+     "d": 95
+    },
+    {
+     "t": "El mismo proyecto, para otra convocatoria",
+     "d": 82
+    },
+    {
+     "t": "Lo que os preguntará la junta",
+     "d": 79
+    },
+    {
+     "t": "Si os la dan: empezar a justificar el primer día",
+     "d": 86
+    },
+    {
+     "t": "Antes de presentar, y vuestra práctica",
+     "d": 106
+    }
+   ]
+  },
+  {
+   "t": "Encuestas con EncuestIA",
+   "c": [
+    {
+     "t": "Una encuesta sirve si cambia una decisión",
+     "d": 92
+    },
+    {
+     "t": "Escribir buenas preguntas",
+     "d": 98
+    },
+    {
+     "t": "Tipos de pregunta, y el antes y después",
+     "d": 108
+    },
+    {
+     "t": "El código calcula, la IA lee y redacta",
+     "d": 90
+    },
+    {
+     "t": "Subir la encuesta y revisar las preguntas",
+     "d": 101
+    },
+    {
+     "t": "Leer las tablas antes que el relato",
+     "d": 104
+    },
+    {
+     "t": "Esa nota tan alta",
+     "d": 88
+    },
+    {
+     "t": "Una trampa escondida en los datos",
+     "d": 107
+    },
+    {
+     "t": "Temas y comentarios con la IA",
+     "d": 117
+    },
+    {
+     "t": "Revisar el resumen y las conclusiones",
+     "d": 135
+    },
+    {
+     "t": "Cuántas respuestas, y de quién",
+     "d": 91
+    },
+    {
+     "t": "Proteger a quien responde",
+     "d": 96
+    },
+    {
+     "t": "El informe en Word, y a quién se lo devolvéis",
+     "d": 91
+    },
+    {
+     "t": "Contarlo en la asamblea",
+     "d": 90
+    },
+    {
+     "t": "De los datos a las decisiones",
+     "d": 88
+    },
+    {
+     "t": "Del informe al boletín, con JuntIA",
+     "d": 94
+    },
+    {
+     "t": "Las cuatro aplicaciones, a lo largo de un año",
+     "d": 74
+    },
+    {
+     "t": "Vuestra práctica y el cierre del curso",
+     "d": 111
+    }
+   ]
+  }
+ ]
+}

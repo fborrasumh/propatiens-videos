@@ -1,0 +1,158 @@
+WEBVTT
+
+1
+00:00:03.302 --> 00:00:07.850
+Toda la inteligencia artificial generativa empieza igual: escribís un texto y el
+
+2
+00:00:07.880 --> 00:00:09.051
+modelo devuelve otro.
+
+3
+00:00:09.462 --> 00:00:14.789
+Lo que le pedís, junto con el material que le dais, se llama prompt. Es la entrada.
+
+4
+00:00:14.819 --> 00:00:17.436
+Lo que genera es la respuesta, la salida.
+
+5
+00:00:17.845 --> 00:00:22.365
+Por ejemplo: con estas notas de la junta, redacta un recordatorio breve de la
+
+6
+00:00:22.395 --> 00:00:25.909
+asamblea del jueves para los socios. Y sale el recordatorio.
+
+7
+00:00:26.321 --> 00:00:31.535
+Fijaos en las tres partes de ese encargo: el material, que son las notas; la tarea,
+
+8
+00:00:31.565 --> 00:00:36.843
+que es un recordatorio breve; y para quién es, los socios. Si falta una de las tres,
+
+9
+00:00:36.873 --> 00:00:39.055
+el modelo la rellena por su cuenta.
+
+10
+00:00:39.466 --> 00:00:44.337
+La calidad depende mucho de lo que le deis. Si las notas son claras, el recordatorio
+
+11
+00:00:44.367 --> 00:00:49.064
+será claro. Las aplicaciones del curso ya llevan los prompts escritos y probados,
+
+12
+00:00:49.094 --> 00:00:51.573
+para que vosotros pongáis solo el material.
+
+13
+00:00:51.986 --> 00:00:56.169
+¿Y cómo lo hace? Esta es la idea más importante de hoy. Un modelo de lenguaje
+
+14
+00:00:56.199 --> 00:00:57.756
+predice la siguiente palabra.
+
+15
+00:00:58.167 --> 00:01:02.829
+Mirad esta frase: la próxima reunión de la junta será el… ¿qué viene ahora? El
+
+16
+00:01:02.859 --> 00:01:05.957
+modelo calcula la probabilidad de cada continuación.
+
+17
+00:01:06.367 --> 00:01:11.670
+Jueves es muy probable. Próximo, también. Día, un poco menos. Las cifras de esta
+
+18
+00:01:11.700 --> 00:01:15.270
+pantalla son inventadas, para que se entienda la idea.
+
+19
+00:01:15.680 --> 00:01:20.028
+Si pulso «jueves», la frase queda completa y suena perfectamente natural.
+
+20
+00:01:20.439 --> 00:01:25.136
+Pero si pulso «martes», también suena bien. Y solo una de las dos puede ser verdad.
+
+21
+00:01:25.546 --> 00:01:30.412
+Y aquí hay una trampa para nosotros: solemos fiarnos de quien escribe bien. Un texto
+
+22
+00:01:30.442 --> 00:01:35.307
+con faltas nos pone en guardia. Uno impecable, no. Con la IA hay que darle la vuelta
+
+23
+00:01:35.337 --> 00:01:36.239
+a esa costumbre.
+
+24
+00:01:36.650 --> 00:01:41.493
+El modelo no ha mirado vuestra agenda. Ha elegido algo probable. Por eso escribe con
+
+25
+00:01:41.523 --> 00:01:46.250
+tanta soltura, y por eso puede inventar una fecha, una cifra o una cita sin que se
+
+26
+00:01:46.280 --> 00:01:46.541
+note.
+
+27
+00:01:46.952 --> 00:01:51.532
+De aquí sale la norma del curso: hay que revisar siempre. Y de aquí sale también la
+
+28
+00:01:51.562 --> 00:01:55.975
+forma de trabajar de nuestras aplicaciones, que obligan a la IA a decir de dónde
+
+29
+00:01:56.005 --> 00:01:56.808
+saca cada dato.
+
+30
+00:01:57.217 --> 00:02:03.160
+Los modelos los fabrican unas pocas empresas. En Estados Unidos, OpenAI, que hace
+
+31
+00:02:03.190 --> 00:02:07.584
+ChatGPT; Google, con Gemini; Anthropic, con Claude; y otras.
+
+32
+00:02:07.995 --> 00:02:13.636
+En Europa está Mistral, que es francesa. Y en China, DeepSeek, Alibaba y varias más.
+
+33
+00:02:14.052 --> 00:02:18.514
+El país importa, porque decide dónde se tratan los datos y con qué garantías.
+
+34
+00:02:18.544 --> 00:02:19.798
+Volveremos sobre ello.
+
+35
+00:02:20.209 --> 00:02:25.154
+Las aplicaciones del curso funcionan con tres: OpenAI, Google Gemini y Anthropic
+
+36
+00:02:25.184 --> 00:02:30.006
+Claude. Podéis cambiar de uno a otro cuando queráis. En los vídeos uso OpenAI.
+
+37
+00:02:30.416 --> 00:02:35.109
+¿Cuál es mejor? Depende del mes. Se adelantan unos a otros continuamente. Para lo
+
+38
+00:02:35.139 --> 00:02:39.832
+que hacemos en este curso cualquiera de los tres sirve, así que no perdáis tiempo
+
+39
+00:02:39.862 --> 00:02:41.231
+con las clasificaciones.
+

@@ -1,0 +1,166 @@
+WEBVTT
+
+1
+00:00:03.301 --> 00:00:07.889
+Este es el capítulo más importante para una asociación de pacientes. Los datos de
+
+2
+00:00:07.919 --> 00:00:12.621
+salud son una categoría especial en el reglamento europeo de protección de datos, y
+
+3
+00:00:12.651 --> 00:00:14.388
+vosotros los manejáis a diario.
+
+4
+00:00:14.799 --> 00:00:19.091
+Cuando se usa la API, el proveedor no emplea por defecto vuestros datos para
+
+5
+00:00:19.121 --> 00:00:22.957
+entrenar sus modelos. Aun así, los datos salen de vuestro ordenador.
+
+6
+00:00:23.368 --> 00:00:28.030
+Así que hay cosas que nunca se envían: historias clínicas, listados de socios, ni
+
+7
+00:00:28.060 --> 00:00:31.332
+ningún dato de salud que permita saber de quién se habla.
+
+8
+00:00:31.743 --> 00:00:36.266
+Y cuidado, porque no hace falta un nombre para identificar a alguien. En un pueblo
+
+9
+00:00:36.296 --> 00:00:40.818
+pequeño, «la mujer de treinta años con diabetes que trabaja en la farmacia» es una
+
+10
+00:00:40.848 --> 00:00:41.762
+persona concreta.
+
+11
+00:00:42.172 --> 00:00:47.117
+Haced siempre esta prueba: si un vecino leyera el texto, ¿sabría de quién habla? Si
+
+12
+00:00:47.147 --> 00:00:49.394
+la respuesta es sí, hay que cambiarlo.
+
+13
+00:00:51.315 --> 00:00:56.800
+Las aplicaciones ayudan. Os lo enseño en JuntIA, con las notas de una reunión de la
+
+14
+00:00:56.830 --> 00:00:58.129
+asociación ficticia.
+
+15
+00:00:58.538 --> 00:01:00.355
+Subo el archivo de notas del kit.
+
+16
+00:01:00.765 --> 00:01:04.457
+Escribo la idea: acta de la junta directiva del doce de noviembre.
+
+17
+00:01:04.866 --> 00:01:09.437
+Y pulso «Hacerlo». Todavía no ha salido nada. La aplicación se para y me enseña lo
+
+18
+00:01:09.467 --> 00:01:10.335
+que va a enviar.
+
+19
+00:01:10.745 --> 00:01:15.316
+Aquí dice cuántos caracteres salen, hacia qué proveedor y cuántos datos personales
+
+20
+00:01:15.346 --> 00:01:15.877
+ha tapado.
+
+21
+00:01:16.287 --> 00:01:20.633
+Las notas terminaban con el correo de la secretaría. Si bajo hasta el final del
+
+22
+00:01:20.663 --> 00:01:24.122
+envío, en su lugar aparece la palabra «correo» entre corchetes.
+
+23
+00:01:24.532 --> 00:01:29.628
+Lo mismo hace con los teléfonos, los DNI y las cuentas bancarias. Pero mirad los
+
+24
+00:01:29.658 --> 00:01:34.753
+asistentes: Lucía, Andrés, Pilar. Los nombres propios siguen ahí. Un programa no
+
+25
+00:01:34.783 --> 00:01:36.675
+siempre sabe qué es un nombre.
+
+26
+00:01:37.085 --> 00:01:41.545
+En estas notas son los cargos de una asociación inventada, y no pasa nada. Pero si
+
+27
+00:01:41.575 --> 00:01:45.924
+apareciera «Lucía nos cuenta que le han subido la insulina», ese dato no debería
+
+28
+00:01:45.954 --> 00:01:48.497
+estar en el archivo. Se quita antes de subirlo.
+
+29
+00:01:48.907 --> 00:01:53.538
+Por eso hay una casilla que tenéis que marcar vosotros, después de leerlo. No es un
+
+30
+00:01:53.568 --> 00:01:57.413
+trámite: es el momento de cancelar si veis algo que no debería salir.
+
+31
+00:01:57.824 --> 00:02:00.890
+Yo cancelo. En la sesión dos haremos el acta de verdad.
+
+32
+00:02:01.900 --> 00:02:05.513
+Todo esto se resume en cuatro normas, que valen para el curso entero.
+
+33
+00:02:05.924 --> 00:02:10.198
+Revisad: todo lo que genera la IA pasa por una persona antes de publicarse.
+
+34
+00:02:10.608 --> 00:02:15.492
+Declarad: decid cuándo un texto se ha preparado con ayuda de IA, sobre todo hacia
+
+35
+00:02:15.522 --> 00:02:15.856
+fuera.
+
+36
+00:02:16.265 --> 00:02:20.138
+Proteged: quitad los datos personales y pensad quién podría verlos.
+
+37
+00:02:20.548 --> 00:02:25.961
+Y con prudencia: nada de recomendaciones clínicas. Ante la duda, a un profesional
+
+38
+00:02:25.991 --> 00:02:26.632
+sanitario.
+
+39
+00:02:27.042 --> 00:02:32.083
+Os propongo una cosa: llevad estas cuatro normas a la próxima junta y aprobadlas.
+
+40
+00:02:32.113 --> 00:02:36.778
+Media página. Así, cuando alguien nuevo use estas herramientas, sabrá a qué
+
+41
+00:02:36.808 --> 00:02:37.341
+atenerse.
+

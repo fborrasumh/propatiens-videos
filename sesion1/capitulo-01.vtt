@@ -1,0 +1,142 @@
+WEBVTT
+
+1
+00:00:03.303 --> 00:00:08.257
+Hola. Soy Fernando Borrás, de la Universidad Miguel Hernández de Elche. Bienvenidos
+
+2
+00:00:08.287 --> 00:00:13.121
+al curso de inteligencia artificial para asociaciones de pacientes, del Instituto
+
+3
+00:00:13.151 --> 00:00:15.343
+ProPatiens y la Cátedra del Paciente.
+
+4
+00:00:15.753 --> 00:00:20.449
+Este curso está pensado para quien saca adelante una asociación con pocas manos y
+
+5
+00:00:20.479 --> 00:00:25.291
+poco tiempo. No hace falta saber informática. Hace falta un ordenador, un navegador
+
+6
+00:00:25.321 --> 00:00:26.341
+y ganas de probar.
+
+7
+00:00:26.751 --> 00:00:31.080
+Tampoco vengo a deciros que la IA lo hace todo. Vengo a enseñaros qué hace bien,
+
+8
+00:00:31.110 --> 00:00:33.150
+dónde se equivoca y cómo se la vigila.
+
+9
+00:00:33.562 --> 00:00:38.123
+Son cinco sesiones. En esta primera ponemos los cimientos: qué hay detrás de un
+
+10
+00:00:38.153 --> 00:00:42.830
+chat, cuánto cuesta y cómo usarlo con vuestra propia clave, sin perder el control
+
+11
+00:00:42.860 --> 00:00:44.341
+del gasto ni de los datos.
+
+12
+00:00:44.751 --> 00:00:49.950
+Al acabar tendréis tres cosas. La primera es criterio: saber elegir un modelo según
+
+13
+00:00:49.980 --> 00:00:51.903
+la tarea, el coste y los datos.
+
+14
+00:00:52.313 --> 00:00:57.239
+La segunda, una clave de API con saldo y con un tope de gasto. Enseguida veremos qué
+
+15
+00:00:57.269 --> 00:00:57.652
+es eso.
+
+16
+00:00:58.062 --> 00:01:02.656
+Y la tercera, el perfil de vuestra asociación: un archivo pequeño con vuestra
+
+17
+00:01:02.686 --> 00:01:07.699
+misión, vuestro tono y vuestra marca, que usaréis en las cuatro sesiones siguientes.
+
+18
+00:01:08.710 --> 00:01:11.719
+Todo está en el portal del curso, abierto y gratuito.
+
+19
+00:01:12.130 --> 00:01:18.008
+Está en seis idiomas: castellano, catalán, euskera, gallego, inglés y portugués. Se
+
+20
+00:01:18.038 --> 00:01:19.432
+cambian aquí arriba.
+
+21
+00:01:19.842 --> 00:01:25.937
+Aquí están las cuatro aplicaciones. JuntIA, para la comunicación interna: actas,
+
+22
+00:01:25.967 --> 00:01:28.004
+convocatorias, comunicados.
+
+23
+00:01:28.415 --> 00:01:33.942
+DifundIA, para la comunicación externa: redes, boletín, prensa.
+
+24
+00:01:34.354 --> 00:01:40.376
+SubvencIA, para mejorar proyectos de financiación. Y EncuestIA, para analizar
+
+25
+00:01:40.406 --> 00:01:41.162
+encuestas.
+
+26
+00:01:41.572 --> 00:01:46.073
+Un poco más abajo hay un kit de prácticas. Es la documentación completa de una
+
+27
+00:01:46.103 --> 00:01:50.603
+asociación inventada, la Asociación Equilibrio, de personas con diabetes de un
+
+28
+00:01:50.633 --> 00:01:51.822
+pueblo que no existe.
+
+29
+00:01:52.233 --> 00:01:56.900
+Descargadlo. En los vídeos trabajaré siempre con esos archivos, así que podéis
+
+30
+00:01:56.930 --> 00:02:00.093
+pausar y repetir cada paso con los mismos documentos.
+
+31
+00:02:00.503 --> 00:02:04.125
+Y aquí tenéis las cinco sesiones, con lo que se entrega en cada una.
+
+32
+00:02:04.535 --> 00:02:09.050
+Cada sesión tiene su presentación, con notas, por si queréis repetirla en vuestra
+
+33
+00:02:09.080 --> 00:02:13.651
+asociación. Ese es también un buen uso del curso: que quien lo haga se lo cuente a
+
+34
+00:02:13.681 --> 00:02:14.212
+los demás.
+
+35
+00:02:14.622 --> 00:02:19.313
+Mi consejo: ved un capítulo, paradlo y hacedlo. Con mirar no se aprende.
+

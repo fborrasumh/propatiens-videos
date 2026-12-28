@@ -1,0 +1,186 @@
+WEBVTT
+
+1
+00:00:03.302 --> 00:00:08.571
+Vamos a crear la clave. Antes, seis reglas. La primera: es como una tarjeta de
+
+2
+00:00:08.601 --> 00:00:13.055
+crédito. Nunca en un correo, ni en un chat, ni en una diapositiva.
+
+3
+00:00:13.466 --> 00:00:17.755
+Segunda, con tope de gasto. Tercera, sin recarga automática.
+
+4
+00:00:18.166 --> 00:00:23.230
+Cuarta, con un nombre, para poder borrarla sin afectar a nada más. Quinta, el modelo
+
+5
+00:00:23.260 --> 00:00:24.140
+según la tarea.
+
+6
+00:00:24.552 --> 00:00:29.638
+Y sexta: si alguien la ve, la borráis y creáis otra. Es gratis y se tarda diez
+
+7
+00:00:29.668 --> 00:00:30.229
+segundos.
+
+8
+00:00:30.640 --> 00:00:35.136
+La primera se incumple más de lo que parece. Una clave pegada en una diapositiva la
+
+9
+00:00:35.166 --> 00:00:39.171
+puede copiar cualquiera que vea la presentación, y gastar a vuestra costa.
+
+10
+00:00:39.582 --> 00:00:44.380
+Paso uno. Entrad en platform punto openai punto com. Es la plataforma para
+
+11
+00:00:44.410 --> 00:00:49.860
+desarrollar, no la página de ChatGPT. Si ya tenéis cuenta, sirve la misma. Os pedirá
+
+12
+00:00:49.890 --> 00:00:51.883
+verificar el correo y el móvil.
+
+13
+00:00:52.294 --> 00:00:57.780
+Paso dos. En los ajustes, en el apartado de facturación, añadid una tarjeta y cinco
+
+14
+00:00:57.810 --> 00:01:01.901
+dólares de saldo. Sin saldo, la clave existe pero no contesta.
+
+15
+00:01:02.312 --> 00:01:07.373
+Y comprobad que la recarga automática está apagada. Así, cuando se acaben los cinco
+
+16
+00:01:07.403 --> 00:01:08.477
+dólares, se acabó.
+
+17
+00:01:08.888 --> 00:01:10.973
+Con ese saldo sobra para todo el curso.
+
+18
+00:01:11.384 --> 00:01:16.028
+Paso tres. En el apartado de límites, poned un presupuesto mensual de cinco dólares
+
+19
+00:01:16.058 --> 00:01:17.717
+y un aviso al llegar a cuatro.
+
+20
+00:01:18.128 --> 00:01:23.032
+Paso cuatro. En el apartado de claves, cread una nueva. Ponedle un nombre que
+
+21
+00:01:23.062 --> 00:01:25.403
+reconozcáis, como «curso ProPatiens».
+
+22
+00:01:25.812 --> 00:01:30.627
+La clave se muestra una sola vez. Copiadla en ese momento y guardadla en un gestor
+
+23
+00:01:30.657 --> 00:01:34.762
+de contraseñas. Si la perdéis no se recupera: se borra y se crea otra.
+
+24
+00:01:35.172 --> 00:01:39.620
+Las pantallas de la presentación son esquemas. La página real cambia de vez en
+
+25
+00:01:39.650 --> 00:01:42.031
+cuando, pero los nombres suelen ser estos.
+
+26
+00:01:45.105 --> 00:01:49.832
+Paso cinco. Abrimos cualquiera de las aplicaciones y pulsamos «IA», arriba a la
+
+27
+00:01:49.862 --> 00:01:50.313
+derecha.
+
+28
+00:01:50.723 --> 00:01:52.128
+Aquí se elige el proveedor.
+
+29
+00:01:52.539 --> 00:01:57.671
+Antes de pegarla, leed esto. La clave queda guardada solo en este navegador. Las
+
+30
+00:01:57.701 --> 00:02:02.445
+cuatro aplicaciones la comparten, así que no hace falta repetirlo. En otro
+
+31
+00:02:02.475 --> 00:02:03.348
+ordenador, sí.
+
+32
+00:02:03.758 --> 00:02:08.806
+Y aquí se pega la clave. Yo escribo una falsa: no veréis la mía, y nadie debería ver
+
+33
+00:02:08.836 --> 00:02:09.471
+la vuestra.
+
+34
+00:02:09.881 --> 00:02:14.450
+Y mirad lo que ocurre con la falsa: la aplicación pregunta al proveedor, y avisa de
+
+35
+00:02:14.480 --> 00:02:19.048
+que no la reconoce. Es el mismo aviso que veréis si os dejáis un carácter al copiar
+
+36
+00:02:19.078 --> 00:02:19.657
+la vuestra.
+
+37
+00:02:20.067 --> 00:02:24.736
+Debajo se elige el modelo. Con vuestra clave puesta, este botón carga la lista de
+
+38
+00:02:24.766 --> 00:02:25.896
+los que podéis usar.
+
+39
+00:02:26.306 --> 00:02:31.015
+Y si usáis un ordenador compartido, el de la sede o el de una biblioteca, borradla
+
+40
+00:02:31.045 --> 00:02:34.770
+al terminar. Se abre esta misma ventana y se deja el campo vacío.
+
+41
+00:02:35.782 --> 00:02:38.830
+Si algo falla, casi siempre es una de estas cosas.
+
+42
+00:02:39.240 --> 00:02:43.971
+Si el mensaje dice «insufficient quota», la clave es buena, pero falta saldo.
+
+43
+00:02:44.382 --> 00:02:48.591
+Si dice «incorrect API key», suele ser un espacio que se ha colado al copiar.
+
+44
+00:02:49.002 --> 00:02:53.693
+Y si no podéis usar la tarjeta de la asociación, sirve una personal o de prepago.
+
+45
+00:02:54.104 --> 00:02:58.977
+¿Y si hoy no podéis? No pasa nada. Seguid con los ejemplos y cread la clave antes de
+
+46
+00:02:59.007 --> 00:02:59.794
+la sesión dos.
+
