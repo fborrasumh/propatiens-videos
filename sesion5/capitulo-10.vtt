@@ -1,0 +1,138 @@
+WEBVTT
+
+1
+00:00:03.302 --> 00:00:07.789
+Vuelvo arriba. El resumen que ha escrito la IA lleva una marca verde: cifras
+
+2
+00:00:07.819 --> 00:00:08.503
+comprobadas.
+
+3
+00:00:08.914 --> 00:00:12.918
+El código ha buscado cada número del texto en las tablas, y están todos.
+
+4
+00:00:13.328 --> 00:00:17.719
+Y ha hecho algo bien. Dice que las valoraciones fueron más altas, «aunque no
+
+5
+00:00:17.749 --> 00:00:22.314
+necesariamente proceden de las mismas personas». Es justo la prudencia que hace
+
+6
+00:00:22.344 --> 00:00:22.663
+falta.
+
+7
+00:00:23.075 --> 00:00:27.912
+Pero hay una palabra que yo cambiaría. Dice que respondieron ciento quince personas,
+
+8
+00:00:27.942 --> 00:00:32.490
+y son ciento quince respuestas. Quien contestó antes y después está contado dos
+
+9
+00:00:32.520 --> 00:00:35.504
+veces. Guardad este detalle, porque volverá a salir.
+
+10
+00:00:35.914 --> 00:00:40.273
+Comparad ahora con lo que apuntasteis en el papel. ¿Ha visto la IA lo del tiempo
+
+11
+00:00:40.303 --> 00:00:42.632
+desde el diagnóstico? Vamos a esa pregunta.
+
+12
+00:00:43.042 --> 00:00:47.770
+Lo comenta aquí. Dice que hay más personas con menos de un año, y que son grupos
+
+13
+00:00:47.800 --> 00:00:52.647
+distintos. Pero no lo relaciona con las demás mejoras, y en las conclusiones no lo
+
+14
+00:00:52.677 --> 00:00:55.858
+menciona. Esa conexión tendréis que añadirla vosotros.
+
+15
+00:00:56.266 --> 00:01:01.024
+La IA describe cada tabla muy bien. Lo que le cuesta es cruzar dos y preguntarse qué
+
+16
+00:01:01.054 --> 00:01:01.594
+significa.
+
+17
+00:01:05.993 --> 00:01:10.406
+En nuestra encuesta no ha fallado ninguna cifra. Para que veáis qué pasa cuando
+
+18
+00:01:10.436 --> 00:01:14.568
+falla, abro el ejemplo que trae la aplicación. Tiene dos errores puestos a
+
+19
+00:01:14.598 --> 00:01:15.130
+propósito.
+
+20
+00:01:15.540 --> 00:01:19.427
+En las conclusiones dice que el noventa y siete por ciento recomendaría la
+
+21
+00:01:19.457 --> 00:01:20.010
+asociación.
+
+22
+00:01:20.420 --> 00:01:25.204
+Suena estupendo. Es una frase perfecta para una memoria. Pero en esa encuesta nadie
+
+23
+00:01:25.234 --> 00:01:29.959
+preguntó si recomendarían la asociación. El código no encuentra el noventa y siete
+
+24
+00:01:29.989 --> 00:01:31.467
+en ninguna tabla, y avisa.
+
+25
+00:01:31.877 --> 00:01:36.484
+En un chat normal, esa frase habría pasado. Y dentro de un año estaría en vuestra
+
+26
+00:01:36.514 --> 00:01:39.632
+web, en la memoria y en la solicitud de una subvención.
+
+27
+00:01:40.645 --> 00:01:43.362
+Y un aviso para lo que el código no ve: los verbos.
+
+28
+00:01:43.775 --> 00:01:47.988
+«Las personas con diabetes piensan». No. «Entre quienes respondieron».
+
+29
+00:01:48.398 --> 00:01:52.763
+«El taller lo demuestra». No. «La media pasó de dos con seis a cuatro con dos».
+
+30
+00:01:53.173 --> 00:01:56.320
+«Gracias al taller». No. «Coincide con el taller».
+
+31
+00:01:56.732 --> 00:02:02.237
+Las cifras pueden ser correctas, y la frase, injusta. Leedlo buscando estas
+
+32
+00:02:02.267 --> 00:02:05.705
+palabras: demuestra, gracias a, todos, siempre.
+
+33
+00:02:06.115 --> 00:02:10.303
+¿Queda peor un informe así de prudente? Al contrario. Un financiador que lee los
+
+34
+00:02:10.333 --> 00:02:13.413
+límites de una encuesta se fía más de lo que dice el resto.
+

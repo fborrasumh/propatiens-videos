@@ -1,0 +1,110 @@
+WEBVTT
+
+1
+00:00:03.303 --> 00:00:08.981
+Ya estoy en EncuestIA. Tiene tres pasos: la encuesta, las preguntas y el informe.
+
+2
+00:00:09.391 --> 00:00:11.278
+Subo el archivo CSV del kit.
+
+3
+00:00:11.688 --> 00:00:16.647
+Se lee al momento, y en mi ordenador. Todavía no ha salido nada hacia ningún sitio.
+
+4
+00:00:16.677 --> 00:00:19.171
+Ciento quince respuestas y trece columnas.
+
+5
+00:00:19.582 --> 00:00:24.021
+Ha encontrado una columna con correos electrónicos, y la ha apartado. No se va a
+
+6
+00:00:24.051 --> 00:00:25.306
+usar en ningún cálculo.
+
+7
+00:00:25.715 --> 00:00:30.544
+Es muy habitual. Google Forms recoge el correo si marcáis esa casilla, y luego nadie
+
+8
+00:00:30.574 --> 00:00:35.286
+se acuerda de que está ahí. Si lo que queréis es una encuesta anónima, desmarcadla
+
+9
+00:00:35.316 --> 00:00:36.617
+al crear el formulario.
+
+10
+00:00:37.028 --> 00:00:41.389
+Paso dos. Aquí la aplicación ha adivinado el tipo de cada pregunta, y hay que
+
+11
+00:00:41.419 --> 00:00:42.074
+comprobarlo.
+
+12
+00:00:42.484 --> 00:00:46.523
+La edad, un número. El tiempo desde el diagnóstico, opciones.
+
+13
+00:00:46.934 --> 00:00:52.099
+Las cuatro notas del uno al cinco, como escala. Esto es importante. Si las dejáis
+
+14
+00:00:52.129 --> 00:00:54.409
+como opciones, no tendréis la media.
+
+15
+00:00:54.819 --> 00:01:00.623
+Las actividades, varias opciones. Y las dos últimas, respuesta abierta. Está todo
+
+16
+00:01:00.653 --> 00:01:00.983
+bien.
+
+17
+00:01:01.392 --> 00:01:06.438
+¿Cuándo se equivoca? Por ejemplo, con el código postal. Es un número, pero hacer la
+
+18
+00:01:06.468 --> 00:01:11.392
+media de los códigos postales no tiene ningún sentido. Se cambia a opciones, y ya
+
+19
+00:01:11.422 --> 00:01:11.698
+está.
+
+20
+00:01:12.110 --> 00:01:16.591
+Arriba se eligen las comparaciones. La primera es el antes y después. Le digo que
+
+21
+00:01:16.621 --> 00:01:18.206
+está en la columna «momento».
+
+22
+00:01:18.615 --> 00:01:23.022
+Comprobad que el «antes» es el antes. Si estuviera al revés, todas las mejoras
+
+23
+00:01:23.052 --> 00:01:24.671
+saldrían como empeoramientos.
+
+24
+00:01:25.082 --> 00:01:30.199
+Y la segunda, los grupos. Elijo «perfil», para separar a las personas con diabetes
+
+25
+00:01:30.229 --> 00:01:31.329
+de sus familiares.
+
+26
+00:01:31.738 --> 00:01:36.437
+La nota de aquí abajo dice que los grupos de menos de cinco personas no se muestran.
+
+27
+00:01:36.467 --> 00:01:39.701
+Es para que nadie pueda ser reconocido. Volveremos a esto.
+

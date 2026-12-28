@@ -1,0 +1,86 @@
+WEBVTT
+
+1
+00:00:03.303 --> 00:00:07.098
+EncuestIA es la aplicación donde mejor se ve la idea del curso.
+
+2
+00:00:07.509 --> 00:00:12.614
+Las tablas, los porcentajes, las medias y los gráficos los hace el código. Con la
+
+3
+00:00:12.644 --> 00:00:14.008
+aritmética de siempre.
+
+4
+00:00:14.423 --> 00:00:19.051
+Y esa parte funciona sin clave. Podéis tener un informe completo sin haber usado
+
+5
+00:00:19.081 --> 00:00:20.448
+inteligencia artificial.
+
+6
+00:00:20.859 --> 00:00:25.547
+La IA entra al final. Agrupa las respuestas abiertas en temas y redacta el resumen.
+
+7
+00:00:25.958 --> 00:00:30.819
+¿Por qué no le damos la hoja entera a un chat y le pedimos los porcentajes? Porque
+
+8
+00:00:30.849 --> 00:00:35.174
+un modelo de lenguaje no calcula: escribe. Os dará números creíbles, bien
+
+9
+00:00:35.204 --> 00:00:38.514
+presentados, y algunos estarán mal. Y no sabréis cuáles.
+
+10
+00:00:38.925 --> 00:00:44.024
+Además, así salen menos datos. Las filas de la encuesta, con lo que contestó cada
+
+11
+00:00:44.054 --> 00:00:45.797
+persona, no se envían nunca.
+
+12
+00:00:46.210 --> 00:00:50.923
+El archivo que hace falta es muy simple: una fila por persona y una columna por
+
+13
+00:00:50.953 --> 00:00:54.405
+pregunta. Es lo que descarga Google Forms, sin tocar nada.
+
+14
+00:00:54.817 --> 00:00:59.902
+Si la encuesta es en papel, toca pasarla a mano. Haced esa misma tabla, escribid las
+
+15
+00:00:59.932 --> 00:01:04.895
+opciones siempre igual, y dejad vacías las que no contestaron. No pongáis un cero,
+
+16
+00:01:04.925 --> 00:01:06.966
+porque el cero cuenta en la media.
+
+17
+00:01:07.378 --> 00:01:11.954
+Y antes de subir nada, borrad del archivo las columnas con nombres, correos y
+
+18
+00:01:11.984 --> 00:01:15.783
+teléfonos. La aplicación las aparta, pero es mejor que no estén.
+
+19
+00:01:16.195 --> 00:01:20.537
+El ejemplo de hoy es la encuesta del kit. La pasó la asociación al empezar y al
+
+20
+00:01:20.567 --> 00:01:24.744
+terminar sus talleres para personas recién diagnosticadas. Son ciento quince
+
+21
+00:01:24.774 --> 00:01:28.674
+respuestas inventadas, pero con los problemas que tienen las de verdad.
+
